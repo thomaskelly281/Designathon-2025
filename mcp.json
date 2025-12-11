@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sitecore-design-mcp": {
+      "url": "https://sitecore-design-mcp.vercel.app/api/mcp",
+      "transport": "http"
+    }
+  }
+}
